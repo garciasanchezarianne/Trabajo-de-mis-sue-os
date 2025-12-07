@@ -1,0 +1,31 @@
+body {
+    background: #f2f4f8;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+#contenedor-principal {
+    background: white;
+    padding: 20px;
+    width: 80%;
+    margin: auto;
+    border-radius: 10px;
+}
+
+.seccion {
+    margin-bottom: 25px;
+}
+
+.resaltado {
+    color: #d63384;
+    font-weight: bold;
+}
+
+.tabla {
+    width: 100%;
+    background: #fff;
+}
+
+h1, h2 {
+    color: #2c3e50;
+}
